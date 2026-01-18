@@ -1,0 +1,196 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: url(color.png);
+    background-size: cover;
+}
+
+#MainContainer{
+                border: 1px solid black;
+                width: 500px;
+                justify-content: center;
+                text-align: center;
+                align-items: center;
+                font-size: 20px;
+                padding: 10px;
+                margin: 0 auto;
+                margin-top:10%;
+                height: 600px;
+                border-radius: 35px;
+                background-color: white;
+                border: none;
+}
+
+h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight:700;
+    font-style: italic;
+}
+
+.counter {
+   border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  gap: 140px;
+  margin: 15px 0;
+  padding: 10px;
+  background: linear-gradient(
+  135deg,
+  #636df9 10%,
+  #2490f4 60%,
+  #eb0c9d 100%
+);
+}
+
+.counter button {
+  padding: 10px 15px;
+  font-size: 28px;
+  border-radius:50% ;
+  border-right: #15aff7;
+  border-bottom: #2490f4;
+  border:#15aff7;
+  color: white;
+  background:linear-gradient(80deg,rgb(27, 142, 219),rgb(235, 63, 235))
+}
+
+.body{
+        display: flex;
+        margin-left: 40px;
+        margin-top: 20px;
+}
+
+.body input{
+            width: 300px;
+            font-size: 20px;
+            padding: 10px;
+            border-radius: 50px;
+            border: 1px solid gray;           
+}
+
+.body button{
+        position: relative;
+        border-radius: 50px;
+        font-size: 20px;
+        width: 150px;
+        margin-left:-50px;
+        color: white;
+         background:linear-gradient(20deg,rgb(120, 197, 248),rgb(49, 38, 240),rgb(240, 82, 240));
+         border: none;
+}
+
+.box{
+        border: 1px solid rgb(101, 148, 250);
+        box-shadow:1px 2px 3px 2px;
+        margin-top: 20px;
+        margin-left: 40px;
+        width: 400px;
+        height: auto;
+        border-radius:20px ;
+}
+
+.box p{
+        text-align: start;
+        margin-left: 10px;
+        padding: 10px;
+}
+
+.color{
+        margin-top: 20px;
+        width: 450px;
+}
+
+.color h3{
+        color: rgb(125, 208, 236);
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 800;
+}
+
+.color button{
+                font-size: 15px;
+                justify-content: space-evenly;
+                border-radius: 30px;
+                padding: 10px;
+                margin-left: 12px;
+                margin-top: 10px;
+}
+
+.lightblue{
+                background:linear-gradient(45deg,rgb(131, 131, 244),blue);
+                color: white;
+                border: none;        
+                       
+}
+
+.mintgreen{
+                background:linear-gradient(45deg,lightgreen,green);
+                color: white;
+                border: none;
+}
+
+.softyellow{
+                background: linear-gradient(45deg,rgb(255, 211, 128),orange);
+                color: white;
+                border: none;
+
+}
+
+.peach{
+        background: linear-gradient(45deg,lightblue,blue);
+        color: white;
+        border: none;
+}
+
+.green{
+        background: linear-gradient(45deg,rgba(17, 162, 12, 0.546),rgba(0, 90, 128, 0.409));
+        color: white;
+        border: none;
+        
+}
+
+.gold{
+        background: linear-gradient(45deg,rgb(249, 228, 113),gold);
+        color: white;
+        border: none;
+        margin-top: 10px;
+}
+
+.aqua{
+        background: linear-gradient(45deg,rgb(134, 254, 254),aqua);
+        color: white;
+        border: none;
+}
+
+.purple{
+        background:linear-gradient(45deg,rgb(243, 128, 243),purple);
+        color: white;
+        border: none;
+}
+
+.olive{
+        background: linear-gradient(45deg,rgb(183, 183, 1),olive);
+        color: white;
+        border: none;
+}
+
+.blue{
+        background:linear-gradient(45deg,rgb(131, 131, 244),rgb(62, 62, 252));
+        color: white;
+        border: none;
+}
+
+.pink{
+        background: linear-gradient(45deg,rgb(245, 201, 209),rgb(251, 176, 188));
+        color: white;
+        border: none;
+}
+
+.red{
+        background: linear-gradient(45deg,rgb(249, 112, 112),red);
+        color: white;
+        border: none;
+}

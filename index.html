@@ -4,9 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Multi Theme Switcher</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 <body>
-        <h1><span>Multi</span> <span>Theme</span> <span>Switcher</span></h1>
-        
+    <div id="MainContainer">
+        <div class="header">
+        <h1><span style="color: rgb(226, 5, 156);">Multi</span> <span style="color: gold;">Theme</span> <span style="color: rgb(38, 65, 244);">Switcher</span></h1>
+        </div>
+        <div class="counter">
+            <button id="minus">-</button>
+            <button id="zero">0</button>
+            <button id="plus">+</button>
+        </div>
+        <div class="body">
+            <input type="text" id="itemInput" placeholder="Enter new item..."> <button id="add">Add item</button>
+        </div>
+        <ul id="list"></ul>
+        <div class="box">
+            <p><i style="color: rgb(113, 113, 248);" class="fa-solid fa-envelope"></i> Complete Homework<i style="margin-left: 120px; color: rgb(97, 97, 247);" class="fa-solid fa-trash"></i></p>
+            <hr style="border: 1px solid rgb(230, 224, 224);">
+            <p><i style="color: rgb(113, 113, 248);" class="fa-solid fa-envelope"></i> Go For A Walk<i style="margin-left: 180px; color: rgb(97, 97, 247);" class="fa-solid fa-trash"></i></p>
+            <hr style="border: 1px solid rgb(230, 224, 224);">
+            <p><i style="color: rgb(113, 113, 248);" class="fa-solid fa-envelope"></i> Read A Book<i style="margin-left: 190px; color: rgb(97, 97, 247);" class="fa-solid fa-trash"></i></p>
+        </div>
+        <div class="color">
+            <h3>Select Theme:</h2>
+                <button class="lightblue">Light Blue</button>
+                <button class="mintgreen">Mint Green</button>
+                <button class="softyellow">Soft Yellow</button>
+                <button class="peach">Peach</button>
+                <button style="margin-left: 43px;" class="green">Green</button>
+                <button class="gold">Gold</button>
+                <button class="aqua">Aqua</button>
+                <button class="purple">Purple</button>
+                <button class="olive">Olive</button>
+                <button class="blue">Blue</button>
+                <button class="pink">Pink</button>
+                <button class="red">Red</button>
+        </div>
+        </div>
+        <div style="visibility: hidden;">
+            ss
+        </div>
+
+        <script src="script.js"></script>
 </body>
 </html>
